@@ -1,5 +1,3 @@
-Welcome to the harishrajanna84 wiki!
-
 - **How do you enable logging to web application.**
     - Use built-in logging providers like `Microsoft.Extensions.Logging`.
     - Configure logging in `Program.cs` or `Startup.cs` (depending on .NET version).
